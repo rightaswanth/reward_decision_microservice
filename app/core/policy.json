@@ -1,0 +1,47 @@
+{
+    "policy_version": "v1.0.0",
+    "reward_types": {
+        "XP": {
+            "enabled": true,
+            "xp_per_rupee": 10,
+            "max_xp_per_txn": 5000,
+            "min_txn_amount": 10
+        },
+        "CHECKOUT": {
+            "enabled": true,
+            "percentage": 0.05,
+            "max_reward": 100,
+            "min_txn_amount": 100
+        },
+        "GOLD": {
+            "enabled": false,
+            "mg_per_rupee": 0.001,
+            "max_gold_per_txn": 10,
+            "min_txn_amount": 500
+        }
+    },
+    "preferences": {
+        "prefer_checkout": true
+    },
+    "persona_multipliers": {
+        "NEW": 1.5,
+        "RETURNING": 1.0,
+        "VIP": 2.0,
+        "CHURNED": 1.8,
+        "POWER": 2.5,
+        "DEFAULT": 1.0
+    },
+    "cac_settings": {
+        "daily_cap_per_user": 500,
+        "new_user_cap": 200,
+        "returning_user_cap": 100,
+        "vip_cap": 500,
+        "power_cap": 300
+    },
+    "cooldown_seconds": 1800,
+    "feature_flags": {
+        "prefer_xp_mode": true,
+        "enable_cooldown": true
+    },
+    "idempotency_ttl": 86400
+}
